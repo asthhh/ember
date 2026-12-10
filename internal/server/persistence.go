@@ -3,7 +3,7 @@ package server
 import (
 	"time"
 
-	"github.com/yourname/ember/internal/store"
+	"github.com/asthhh/ember/internal/store"
 )
 
 // cmdRewriteAOF compacts the append-only file (see aof.Rewrite).

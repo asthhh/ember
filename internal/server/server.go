@@ -13,9 +13,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/yourname/ember/internal/aof"
-	"github.com/yourname/ember/internal/resp"
-	"github.com/yourname/ember/internal/store"
+	"github.com/asthhh/ember/internal/aof"
+	"github.com/asthhh/ember/internal/resp"
+	"github.com/asthhh/ember/internal/store"
 )
 
 const Version = "0.1.0"

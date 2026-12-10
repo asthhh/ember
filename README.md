@@ -3,7 +3,7 @@
 **A Redis-compatible server in ~2,500 lines of readable, commented Go.**
 It speaks the real Redis protocol, so `redis-cli`, `redis-benchmark` and ordinary client libraries work with it unchanged.
 
-[![CI](https://github.com/yourname/ember/actions/workflows/ci.yml/badge.svg)](https://github.com/yourname/ember/actions/workflows/ci.yml)
+[![CI](https://github.com/asthhh/ember/actions/workflows/ci.yml/badge.svg)](https://github.com/asthhh/ember/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/go-1.22+-00ADD8)](go.mod)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
@@ -39,7 +39,7 @@ Redis is one of the most used databases in the world, and its core ideas fit in 
 ## Quick start
 
 ```bash
-git clone https://github.com/yourname/ember && cd ember
+git clone https://github.com/asthhh/ember && cd ember
 go run ./cmd/ember                  # listens on :6380, writes appendonly.aof
 ```
 

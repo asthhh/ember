@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/yourname/ember/internal/glob"
-	"github.com/yourname/ember/internal/store"
+	"github.com/asthhh/ember/internal/glob"
+	"github.com/asthhh/ember/internal/store"
 )
 
 type cmdFlags uint8

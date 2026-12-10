@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/yourname/ember/internal/aof"
-	"github.com/yourname/ember/internal/resp"
+	"github.com/asthhh/ember/internal/aof"
+	"github.com/asthhh/ember/internal/resp"
 )
 
 // ---- helpers ---------------------------------------------------------------

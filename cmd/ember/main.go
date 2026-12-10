@@ -11,8 +11,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/yourname/ember/internal/aof"
-	"github.com/yourname/ember/internal/server"
+	"github.com/asthhh/ember/internal/aof"
+	"github.com/asthhh/ember/internal/server"
 )
 
 func main() {

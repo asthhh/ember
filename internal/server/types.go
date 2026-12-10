@@ -4,7 +4,7 @@ import (
 	"math"
 	"strings"
 
-	"github.com/yourname/ember/internal/store"
+	"github.com/asthhh/ember/internal/store"
 )
 
 // ---- lists -----------------------------------------------------------------

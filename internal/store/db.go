@@ -4,7 +4,7 @@ package store
 import (
 	"time"
 
-	"github.com/yourname/ember/internal/glob"
+	"github.com/asthhh/ember/internal/glob"
 )
 
 type Kind uint8

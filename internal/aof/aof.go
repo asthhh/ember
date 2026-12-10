@@ -17,7 +17,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/yourname/ember/internal/resp"
+	"github.com/asthhh/ember/internal/resp"
 )
 
 // Policy says when data is forced to disk with fsync. Writing to a file only
